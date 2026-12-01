@@ -1,0 +1,6 @@
+---
+app_image: 'ghcr.io/yegorbelov/devops-ci-app'
+app_tag: 'bfebd39873c13acf7f622888e0c8b0b4f595c9b1'
+app_container_name: 'devops-ci-app'
+app_host_port: 5000
+app_internal_port: 5000
